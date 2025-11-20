@@ -1,4 +1,4 @@
-package Perpustakaan.forntend;
+package Perpustakaan.frontend;
 import Perpustakaan.backend.*;
 import Perpustakaan.backend.src.Kategori;
 public class TestBackEnd {
